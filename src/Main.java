@@ -53,9 +53,11 @@ public class Main {
                         System.out.println("Student not found!");
                     }
                     break;
+
                 case 4:
                     gradeManager.displayAllStudents();
                     break;
+
                 case 5:
                     System.exit(0);
             }
